@@ -11,7 +11,7 @@
         <link rel="prev" href="../rest-api/">
       
       
-        <link rel="next" href="../slack-alerts-make/">
+        <link rel="next" href="../realhomes-crm-api/">
       
       
         
@@ -4161,17 +4161,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#ideas" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Ideas
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#for-developers" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4186,34 +4175,6 @@
   
 </nav>
       
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../slack-alerts-make/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Slack Alerts with Make
-  
-
-    
-  </span>
-  
-  
-
-      </a>
     </li>
   
 
@@ -9325,17 +9286,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#ideas" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Ideas
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#for-developers" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -9382,7 +9332,7 @@
 <ol>
 <li>In the app you want to connect, create a webhook trigger and copy its URL. For example, in Make choose <strong>Webhooks ➤ Custom webhook</strong>, in Zapier choose <strong>Webhooks by Zapier ➤ Catch Hook</strong>.</li>
 <li>In RealHomes, click <strong>Add webhook</strong>.</li>
-<li><strong>Name</strong> (optional): a label for you, such as <code>Slack alerts</code>.</li>
+<li><strong>Name</strong> (optional): a label for you, such as <code>Zapier leads</code>.</li>
 <li><strong>Delivery URL</strong>: paste the URL from step 1. It must be a public <code>http</code> or <code>https</code> address.</li>
 <li><strong>Events</strong>: tick the events this app needs, or <strong>All events, including ones added later</strong>.</li>
 <li>Keep <strong>Active</strong> ticked and click <strong>Save webhook</strong>.</li>
@@ -9671,14 +9621,6 @@
 <li>In rare cases an app may receive the same event twice. Use the event <code>id</code> to skip one it has already handled.</li>
 </ul>
 <hr>
-<h2 id="ideas">Ideas</h2>
-<ul>
-<li><strong>Slack or Teams alerts</strong> for new listings, price drops and new leads: see <a href="../slack-alerts-make/">Slack Alerts with Make</a>.</li>
-<li><strong>Google Sheets</strong>: add a row for every form entry or new lead.</li>
-<li><strong>Email or SMS</strong> to an agent when a deal moves to <strong>Won</strong>.</li>
-<li><strong>Portals and feeds</strong>: update another system when a listing is published, changed or removed, together with the <a href="../rest-api/">REST API</a>.</li>
-</ul>
-<hr>
 <h2 id="for-developers">For Developers</h2>
 <ul>
 <li>Manage webhooks over the API at <code>/wp-json/ere/v1/webhooks</code> (administrators only). See the <a href="../rest-api/">REST API</a> and its OpenAPI file.</li>
@@ -9731,13 +9673,13 @@
 			</a>
 		  
 		  
-			<a href="../slack-alerts-make/" title="Slack Alerts with Make" class="md-footer-nav__link md-footer-nav__link--next" rel="next">
+			<a href="../realhomes-crm-api/" title="CRM API" class="md-footer-nav__link md-footer-nav__link--next" rel="next">
 			  <div class="md-footer-nav__title">
 				<div class="md-ellipsis">
 				  <span class="md-footer-nav__direction">
 					Next
 				  </span>
-				  Slack Alerts with Make
+				  CRM API
 				</div>
 			  </div>
 			  <div class="md-footer-nav__button md-icon">
