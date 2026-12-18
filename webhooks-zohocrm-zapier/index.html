@@ -11,7 +11,7 @@
         <link rel="prev" href="../social-links/">
       
       
-        <link rel="next" href="../new-fields-builder/">
+        <link rel="next" href="../rest-api/">
       
       
         
@@ -22,7 +22,7 @@
     
     
       
-        <title>Webhooks - RealHomes Documentation</title>
+        <title>Form Webhook - RealHomes Documentation</title>
       
     
     
@@ -83,7 +83,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#setup-webhooks" class="md-skip">
+        <a href="#form-webhook" class="md-skip">
           Skip to content
         </a>
       
@@ -118,7 +118,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Webhooks
+              Form Webhook
             
           </span>
         </div>
@@ -3912,7 +3912,7 @@
   <span class="md-ellipsis">
     
   
-    Webhooks
+    Form Webhook
   
 
     
@@ -3930,7 +3930,7 @@
   <span class="md-ellipsis">
     
   
-    Webhooks
+    Form Webhook
   
 
     
@@ -3980,6 +3980,173 @@
     </ul>
   
 </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_13_17">
+        
+          
+          <label class="md-nav__link" for="__nav_13_17" id="__nav_13_17_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    REST API &amp; Webhooks <span class="label">New</span>
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_13_17_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_13_17">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    REST API &amp; Webhooks <span class="label">New</span>
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../rest-api/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    REST API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../event-webhooks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Event Webhooks
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../slack-alerts-make/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Slack Alerts with Make
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../realhomes-crm-api/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CRM API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
       
     </li>
   
@@ -8994,8 +9161,12 @@
 
 
 
-<h1 id="setup-webhooks">Setup Webhooks</h1>
-<p>RealHomes includes <strong>Webhooks</strong> support, allowing you to send lead and property data to external services like <strong>Zapier</strong>, <strong>Zoho CRM</strong>, or other third-party applications automatically.</p>
+<h1 id="form-webhook">Form Webhook</h1>
+<p>The <strong>Form Webhook</strong> sends contact, agent and agency form entries to one URL, for services like <strong>Zapier</strong>, <strong>Zoho CRM</strong> or other third-party applications.</p>
+<div class="admonition tip">
+<p class="admonition-title">Need more than form entries?</p>
+<p>From <strong>Easy Real Estate v3.2.0</strong>, <a href="../event-webhooks/">Event Webhooks</a> also send listing changes (published, updated, price changed, deleted) and CRM activity, to as many apps as you like, with signatures and automatic retries. The Form Webhook keeps working as before.</p>
+</div>
 <h3 id="webhooks-setup-guide"><strong>Webhooks Setup Guide</strong></h3>
 <p>We have prepared a comprehensive guide on how to integrate RealHomes with external apps using webhooks:</p>
 <p><a class="setup-btn" target="_blank" href="https://inspirythemes.com/setup-webhooks-in-realhomes-theme-to-get-push-notifications-to-your-apps/">WEBHOOKS SETUP GUIDE</a></p>
@@ -9007,7 +9178,7 @@
 <div class="tabbed-block">
 <div class="admonition success">
 <p class="admonition-title">RealHomes Settings</p>
-<p><span class="nav-step">Dashboard</span> ➤ <span class="nav-step">RealHomes</span> ➤ <span class="nav-step">Settings</span> ➤ <span class="nav-step">Miscellaneous</span> ➤ <span class="nav-step">Webhooks (tab)</span></p>
+<p><span class="nav-step">Dashboard</span> ➤ <span class="nav-step">RealHomes</span> ➤ <span class="nav-step">Settings</span> ➤ <span class="nav-step">Miscellaneous</span> ➤ <span class="nav-step">Web Hooks</span> ➤ <span class="nav-step">Form Webhook</span></p>
 </div>
 <p><a class="glightbox" data-type="image" data-width="100%" data-height="auto" href="../images/ere-tabs/webhooks-settings.png" data-desc-position="bottom"><img alt="RealHomes Documentation" src="../images/ere-tabs/webhooks-settings.png"></a></p>
 </div>
@@ -9069,13 +9240,13 @@
 			</a>
 		  
 		  
-			<a href="../new-fields-builder/" title="New Fields Builder" class="md-footer-nav__link md-footer-nav__link--next" rel="next">
+			<a href="../rest-api/" title="REST API" class="md-footer-nav__link md-footer-nav__link--next" rel="next">
 			  <div class="md-footer-nav__title">
 				<div class="md-ellipsis">
 				  <span class="md-footer-nav__direction">
 					Next
 				  </span>
-				  New Fields Builder
+				  REST API
 				</div>
 			  </div>
 			  <div class="md-footer-nav__button md-icon">
