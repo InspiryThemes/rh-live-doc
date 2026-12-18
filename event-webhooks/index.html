@@ -4089,6 +4089,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#chat-alerts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Chat Alerts
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#events" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -9214,6 +9225,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#chat-alerts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Chat Alerts
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#events" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -9334,6 +9356,7 @@
 <li>In RealHomes, click <strong>Add webhook</strong>.</li>
 <li><strong>Name</strong> (optional): a label for you, such as <code>Zapier leads</code>.</li>
 <li><strong>Delivery URL</strong>: paste the URL from step 1. It must be a public <code>http</code> or <code>https</code> address.</li>
+<li><strong>Format</strong>: keep <strong>RealHomes JSON</strong> for Zapier, Make or your own code. Pick <strong>Slack</strong>, <strong>Microsoft Teams</strong>, <strong>Discord</strong> or <strong>Google Chat</strong> to post a readable message in that app instead (see <a href="#chat-alerts">Chat Alerts</a>). A Slack, Teams, Discord or Google Chat URL selects its format for you.</li>
 <li><strong>Events</strong>: tick the events this app needs, or <strong>All events, including ones added later</strong>.</li>
 <li>Keep <strong>Active</strong> ticked and click <strong>Save webhook</strong>.</li>
 <li>Click <strong>Send test</strong> on the new webhook. The app receives a <code>ping</code> event and RealHomes shows whether it arrived.</li>
@@ -9342,11 +9365,53 @@
 <h3 id="managing-webhooks"><strong>Managing Webhooks</strong></h3>
 <p>Each webhook in the list shows its URL, its events, whether it is active and the result of the last delivery.</p>
 <ul>
-<li><strong>Edit</strong>: change the name, URL or events, or untick <strong>Active</strong> to pause it without deleting it.</li>
+<li><strong>Edit</strong>: change the name, URL, format or events, or untick <strong>Active</strong> to pause it without deleting it.</li>
 <li><strong>Send test</strong>: send a <code>ping</code> event right away and see the result.</li>
 <li><strong>Deliveries</strong>: the last 50 deliveries, with the time, event, attempt, result and details.</li>
 <li><strong>Delete</strong>: stop sending and remove the webhook and its log.</li>
 </ul>
+<hr>
+<h2 id="chat-alerts">Chat Alerts</h2>
+<p>Send events straight to a team chat, with no Zapier or Make in between. Each message has a short title, the key details and a button or link to the listing or the CRM.</p>
+<table>
+<thead>
+<tr>
+<th>Format</th>
+<th>Where to get the Delivery URL</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Slack</strong></td>
+<td>An Incoming Webhook for the channel (Slack app settings ➤ Incoming Webhooks).</td>
+</tr>
+<tr>
+<td><strong>Microsoft Teams</strong></td>
+<td>A Teams Workflow made from the template "Post to a channel when a webhook request is received".</td>
+</tr>
+<tr>
+<td><strong>Discord</strong></td>
+<td>Channel settings ➤ Integrations ➤ Webhooks ➤ New Webhook ➤ Copy Webhook URL.</td>
+</tr>
+<tr>
+<td><strong>Google Chat</strong></td>
+<td>Space ➤ Apps &amp; integrations ➤ Webhooks ➤ Add webhook.</td>
+</tr>
+</tbody>
+</table>
+<p>Example message for a price change:</p>
+<div class="highlight"><pre><span></span><code>📉 Price dropped: Cap de Nice Villa
+$5,850,000 ➜ $4,850,000
+Location: Nice
+Type: Villa, For Sale
+Rooms: 4 bed · 4 bath
+View listing
+</code></pre></div>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p>Add one webhook per channel. For example, send <strong>form entries and CRM inquiries</strong> to a sales channel, and <strong>property events</strong> to a listings channel.</p>
+</div>
+<p>Text typed by visitors in forms can't ping people (<code>@everyone</code>, <code>@here</code>) or add hidden links in the message.</p>
 <hr>
 <h2 id="events">Events</h2>
 <table>
@@ -9626,6 +9691,7 @@
 <li>Manage webhooks over the API at <code>/wp-json/ere/v1/webhooks</code> (administrators only). See the <a href="../rest-api/">REST API</a> and its OpenAPI file.</li>
 <li>Every event also fires the WordPress actions <code>ere_event</code> and <code>ere_event_{name}</code> (dots become underscores, for example <code>ere_event_property_price_changed</code>), so a plugin can react without a webhook.</li>
 <li>RealHomes skips an event entirely when no webhook or <code>ere_event_{name}</code> listener wants it. A plugin that only listens to <code>ere_event</code> should return <code>true</code> from the <code>ere_event_wanted</code> filter.</li>
+<li>Change the wording of chat messages with the <code>ere_webhook_message</code> filter. It receives the message parts (<code>title</code>, <code>text</code>, <code>facts</code>, <code>link</code>, <code>label</code>) and the event payload.</li>
 <li>Change the property event delay with the <code>ere_property_event_delay</code> filter (seconds, <code>0</code> sends at the end of the request).</li>
 </ul>
 
