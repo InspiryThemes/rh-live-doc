@@ -3116,16 +3116,22 @@
   
 </li>
         
-          <li class="md-nav__item">
-  <a href="#ai-search_1" class="md-nav__link">
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ai-provider-settings" class="md-nav__link">
     <span class="md-ellipsis">
       
-        AI Search
+        AI Provider Settings
       
     </span>
   </a>
   
-</li>
+    <nav class="md-nav" aria-label="AI Provider Settings">
+      <ul class="md-nav__list">
         
           <li class="md-nav__item">
   <a href="#ai-provider" class="md-nav__link">
@@ -3171,6 +3177,34 @@
     <span class="md-ellipsis">
       
         Model
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ai-search-settings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AI Search Settings
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="AI Search Settings">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ai-search_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AI Search
       
     </span>
   </a>
@@ -9488,16 +9522,22 @@
   
 </li>
         
-          <li class="md-nav__item">
-  <a href="#ai-search_1" class="md-nav__link">
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ai-provider-settings" class="md-nav__link">
     <span class="md-ellipsis">
       
-        AI Search
+        AI Provider Settings
       
     </span>
   </a>
   
-</li>
+    <nav class="md-nav" aria-label="AI Provider Settings">
+      <ul class="md-nav__list">
         
           <li class="md-nav__item">
   <a href="#ai-provider" class="md-nav__link">
@@ -9543,6 +9583,34 @@
     <span class="md-ellipsis">
       
         Model
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ai-search-settings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AI Search Settings
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="AI Search Settings">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ai-search_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AI Search
       
     </span>
   </a>
@@ -9769,6 +9837,7 @@
 <div class="admonition info">
 <p class="admonition-title">Important</p>
 <p><strong>AI Search</strong> is introduced in RealHomes <mark class="critic"> <strong>v5.1.0</strong> </mark> (Easy Real Estate <strong>v3.1.0</strong>).</p>
+<p>From RealHomes <strong>v5.2.0</strong> (Easy Real Estate <strong>v3.2.0</strong>) the AI provider, API key and model are set on their own <strong>AI</strong> settings page, shared by every AI feature. Keys you saved before the update are kept.</p>
 </div>
 <p>AI Search lets your visitors describe the home they want <strong>in their own words</strong>, for example:</p>
 <blockquote>
@@ -9805,11 +9874,21 @@
 </div>
 <hr>
 <h2 id="enable-ai-search">Enable AI Search</h2>
-<div class="admonition success">
-<p class="admonition-title">RealHomes Settings</p>
-<p><span class="nav-step">Dashboard</span> ➤ <span class="nav-step">RealHomes</span> ➤ <span class="nav-step">Settings</span> ➤ <span class="nav-step">Property Settings</span> ➤ <span class="nav-step">Property Search</span> ➤ <span class="nav-step">AI Search</span></p>
-</div>
 <h3 id="quick-setup"><strong>Quick Setup</strong></h3>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="v520-and-later" name="__tabbed_1" type="radio"><input id="v510" name="__tabbed_1" type="radio"><div class="tabbed-labels"><label for="v520-and-later">v5.2.0 and Later</label><label for="v510">v5.1.0</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<ol>
+<li>Go to <strong>Dashboard ➤ RealHomes ➤ Settings</strong> and click <strong>AI</strong> in the menu.</li>
+<li>Choose your <strong>AI Provider</strong>.</li>
+<li>Paste your <strong>API Key</strong> (<a href="#how-to-get-an-api-key">how to get one</a>). Leave <strong>Model</strong> empty.</li>
+<li>Click <strong>Save Changes</strong>.</li>
+<li>Click <strong>AI ➤ AI Search</strong> in the menu and set <strong>AI Search</strong> to <strong>Enable</strong>.</li>
+<li>Click <strong>Save Changes</strong>.</li>
+<li>Open your website and click the <strong>AI search</strong> button, or press the <code>/</code> key, to try it.</li>
+</ol>
+</div>
+<div class="tabbed-block">
 <ol>
 <li>Go to <strong>Dashboard ➤ RealHomes ➤ Settings</strong>, open the menu and click <strong>Property Settings ➤ Property Search ➤ AI Search</strong>.</li>
 <li>Set <strong>AI Search</strong> to <strong>Enable</strong>.</li>
@@ -9818,10 +9897,30 @@
 <li>Click <strong>Save Changes</strong>.</li>
 <li>Open your website and click the <strong>AI search</strong> button, or press the <code>/</code> key, to try it.</li>
 </ol>
+</div>
+</div>
+</div>
 <p>The sections below explain every option.</p>
-<p><a class="glightbox" data-type="image" data-width="100%" data-height="auto" href="../images/ai-search/ai-search-settings-enable-provider.png" data-desc-position="bottom"><img alt="Enable AI Search and choose a provider" src="../images/ai-search/ai-search-settings-enable-provider.png"></a></p>
-<h3 id="ai-search_1"><strong>AI Search</strong></h3>
-<p>Turn AI Search on or off. All the other options appear once it is enabled. (Default: Disable)</p>
+<hr>
+<h2 id="ai-provider-settings">AI Provider Settings</h2>
+<p>The provider, API key and model are shared by AI Search and the other AI features of RealHomes, so you set them once.</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="2:2"><input checked="checked" id="v520-and-later_1" name="__tabbed_2" type="radio"><input id="v510_1" name="__tabbed_2" type="radio"><div class="tabbed-labels"><label for="v520-and-later_1">v5.2.0 and Later</label><label for="v510_1">v5.1.0</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="admonition success">
+<p class="admonition-title">RealHomes Settings</p>
+<p><span class="nav-step">Dashboard</span> ➤ <span class="nav-step">RealHomes</span> ➤ <span class="nav-step">Settings</span> ➤ <span class="nav-step">AI</span></p>
+</div>
+</div>
+<div class="tabbed-block">
+<div class="admonition success">
+<p class="admonition-title">RealHomes Settings</p>
+<p><span class="nav-step">Dashboard</span> ➤ <span class="nav-step">RealHomes</span> ➤ <span class="nav-step">Settings</span> ➤ <span class="nav-step">Property Settings</span> ➤ <span class="nav-step">Property Search</span> ➤ <span class="nav-step">AI Search</span></p>
+</div>
+</div>
+</div>
+</div>
+<p><a class="glightbox" data-type="image" data-width="100%" data-height="auto" href="../images/ai-search/ai-settings-provider.png" data-desc-position="bottom"><img alt="Choose an AI provider" src="../images/ai-search/ai-settings-provider.png"></a></p>
 <h3 id="ai-provider"><strong>AI Provider</strong></h3>
 <p>Choose the company whose AI model will read your visitors' searches. You need an account and an API key from the provider you select. (Default: OpenAI)</p>
 <table>
@@ -9865,7 +9964,7 @@
 <p>Paste the API key of the selected provider. If you don't have one yet, follow the steps below.</p>
 <h4 id="how-to-get-an-api-key">How to Get an API Key</h4>
 <p>An API key is a long secret code that lets your website use the provider's AI. Choose your provider:</p>
-<div class="tabbed-set tabbed-alternate" data-tabs="1:5"><input checked="checked" id="openai" name="__tabbed_1" type="radio"><input id="google-gemini" name="__tabbed_1" type="radio"><input id="anthropic-claude" name="__tabbed_1" type="radio"><input id="openrouter" name="__tabbed_1" type="radio"><input id="groq" name="__tabbed_1" type="radio"><div class="tabbed-labels"><label for="openai">OpenAI</label><label for="google-gemini">Google Gemini</label><label for="anthropic-claude">Anthropic Claude</label><label for="openrouter">OpenRouter</label><label for="groq">Groq</label></div>
+<div class="tabbed-set tabbed-alternate" data-tabs="3:5"><input checked="checked" id="openai" name="__tabbed_3" type="radio"><input id="google-gemini" name="__tabbed_3" type="radio"><input id="anthropic-claude" name="__tabbed_3" type="radio"><input id="openrouter" name="__tabbed_3" type="radio"><input id="groq" name="__tabbed_3" type="radio"><div class="tabbed-labels"><label for="openai">OpenAI</label><label for="google-gemini">Google Gemini</label><label for="anthropic-claude">Anthropic Claude</label><label for="openrouter">OpenRouter</label><label for="groq">Groq</label></div>
 <div class="tabbed-content">
 <div class="tabbed-block">
 <ol>
@@ -9936,6 +10035,27 @@
 </div>
 <h3 id="model"><strong>Model</strong></h3>
 <p>Leave this field empty to use the default model shown in the table above. A small, fast model is enough for search and costs less. Enter a different model name only if you want to use a specific one from your provider.</p>
+<hr>
+<h2 id="ai-search-settings">AI Search Settings</h2>
+<div class="tabbed-set tabbed-alternate" data-tabs="4:2"><input checked="checked" id="v520-and-later_2" name="__tabbed_4" type="radio"><input id="v510_2" name="__tabbed_4" type="radio"><div class="tabbed-labels"><label for="v520-and-later_2">v5.2.0 and Later</label><label for="v510_2">v5.1.0</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="admonition success">
+<p class="admonition-title">RealHomes Settings</p>
+<p><span class="nav-step">Dashboard</span> ➤ <span class="nav-step">RealHomes</span> ➤ <span class="nav-step">Settings</span> ➤ <span class="nav-step">AI</span> ➤ <span class="nav-step">AI Search</span></p>
+</div>
+</div>
+<div class="tabbed-block">
+<div class="admonition success">
+<p class="admonition-title">RealHomes Settings</p>
+<p><span class="nav-step">Dashboard</span> ➤ <span class="nav-step">RealHomes</span> ➤ <span class="nav-step">Settings</span> ➤ <span class="nav-step">Property Settings</span> ➤ <span class="nav-step">Property Search</span> ➤ <span class="nav-step">AI Search</span></p>
+</div>
+</div>
+</div>
+</div>
+<p><a class="glightbox" data-type="image" data-width="100%" data-height="auto" href="../images/ai-search/ai-search-settings-enable.png" data-desc-position="bottom"><img alt="Enable AI Search" src="../images/ai-search/ai-search-settings-enable.png"></a></p>
+<h3 id="ai-search_1"><strong>AI Search</strong></h3>
+<p>Turn AI Search on or off. All the other AI Search options appear once it is enabled. (Default: Disable)</p>
 <hr>
 <h2 id="usage-limits">Usage Limits</h2>
 <p>These two options protect your provider bill from heavy use or abuse.</p>
@@ -10016,7 +10136,7 @@
 </div>
 <div class="admonition error">
 <p class="admonition-title"><strong>Searches always show the quick search instead of AI results</strong></p>
-<p>Check that the <strong>API Key</strong> is correct and that your provider account has credit. Also check that you have not reached the <strong>AI Requests per Day</strong> limit. If <code>WP_DEBUG_LOG</code> is on, the exact reason is written to the <code>wp-content/debug.log</code> file.</p>
+<p>Check that the <strong>API Key</strong> on the <strong>AI</strong> settings page is correct and that your provider account has credit. Also check that you have not reached the <strong>AI Requests per Day</strong> limit. If <code>WP_DEBUG_LOG</code> is on, the exact reason is written to the <code>wp-content/debug.log</code> file.</p>
 </div>
 <div class="admonition error">
 <p class="admonition-title"><strong>The microphone button is missing</strong></p>
