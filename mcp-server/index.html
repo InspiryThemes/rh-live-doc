@@ -4228,6 +4228,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#sign-in-from-web-apps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sign In From Web Apps
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -4245,15 +4256,43 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#connect-an-ai-assistant" class="md-nav__link">
+  <a href="#connect-chatgpt-claudeai-and-other-web-apps" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Connect an AI Assistant
+        Connect ChatGPT, claude.ai and Other Web Apps
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Connect an AI Assistant">
+    <nav class="md-nav" aria-label="Connect ChatGPT, claude.ai and Other Web Apps">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#disconnect-an-app" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Disconnect an App
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#connect-with-an-application-password" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Connect With an Application Password
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Connect With an Application Password">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -9440,6 +9479,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#sign-in-from-web-apps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sign In From Web Apps
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -9457,15 +9507,43 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#connect-an-ai-assistant" class="md-nav__link">
+  <a href="#connect-chatgpt-claudeai-and-other-web-apps" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Connect an AI Assistant
+        Connect ChatGPT, claude.ai and Other Web Apps
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Connect an AI Assistant">
+    <nav class="md-nav" aria-label="Connect ChatGPT, claude.ai and Other Web Apps">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#disconnect-an-app" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Disconnect an App
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#connect-with-an-application-password" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Connect With an Application Password
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Connect With an Application Password">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -9550,7 +9628,7 @@
 <p class="admonition-title">Important</p>
 <p>The <strong>MCP Server</strong> is introduced in RealHomes <mark class="critic"> <strong>v5.2.0</strong> </mark> (Easy Real Estate <strong>v3.2.0</strong>, RealHomes CRM <strong>v1.1.0</strong>).</p>
 </div>
-<p>The <strong>MCP Server</strong> connects AI assistants such as <strong>Claude</strong>, <strong>Cursor</strong> and <strong>VS Code</strong> to your website. Once connected, you can work with your listings and CRM by simply asking, for example:</p>
+<p>The <strong>MCP Server</strong> connects AI assistants such as <strong>ChatGPT</strong>, <strong>Claude</strong>, <strong>Cursor</strong> and <strong>VS Code</strong> to your website. Once connected, you can work with your listings and CRM by simply asking, for example:</p>
 <ul>
 <li><em>Which properties for sale have 4 or more bedrooms? Show the price of each.</em></li>
 <li><em>Tell me everything about the Cap den Nice Villa.</em></li>
@@ -9614,7 +9692,8 @@
 <ul>
 <li><strong>WordPress 6.9 or later.</strong> The MCP Server uses the Abilities API added in WordPress 6.9.</li>
 <li><strong>RealHomes REST API turned on</strong>, in <strong>Settings ➤ Miscellaneous ➤ Web Hooks</strong>. It is on by default. See <a href="../rest-api/">REST API</a>.</li>
-<li><strong>HTTPS.</strong> Assistants sign in with an Application Password, and WordPress offers Application Passwords only on sites served over <strong>https</strong>.</li>
+<li><strong>HTTPS.</strong> Web apps such as ChatGPT and claude.ai only connect to sites served over <strong>https</strong>, and WordPress offers Application Passwords only on <strong>https</strong> sites too.</li>
+<li><strong>A public website</strong> for ChatGPT and claude.ai. They connect from the internet, so they can't reach a site that only runs on your computer.</li>
 </ul>
 <hr>
 <h2 id="mcp-server-settings">MCP Server Settings</h2>
@@ -9631,6 +9710,8 @@
 <li><strong>Read and edit</strong> – assistants can also add draft properties, update property details and add or update CRM records.</li>
 </ul>
 <p>(Default: Read and edit)</p>
+<h3 id="sign-in-from-web-apps"><strong>Sign In From Web Apps</strong></h3>
+<p>Lets people connect apps such as ChatGPT and claude.ai by logging in to your website and clicking <strong>Allow</strong>, with no Application Password. Turn it off if you only want assistants that use Application Passwords. (Default: Enable)</p>
 <p>Click <strong>Save Changes</strong>.</p>
 <hr>
 <h2 id="who-can-do-what">Who Can Do What</h2>
@@ -9642,7 +9723,19 @@
 </ul>
 <p>So connect each assistant with the account of the person using it, and never share an administrator's Application Password with others.</p>
 <hr>
-<h2 id="connect-an-ai-assistant">Connect an AI Assistant</h2>
+<h2 id="connect-chatgpt-claudeai-and-other-web-apps">Connect ChatGPT, claude.ai and Other Web Apps</h2>
+<p>Apps that support <strong>custom MCP connectors</strong> sign in through your website, so there is no password to copy.</p>
+<ol>
+<li>Copy the <strong>Server address</strong> from <strong>Settings ➤ AI ➤ MCP Server</strong>, for example <code>https://yoursite.com/wp-json/ere/v1/mcp</code>.</li>
+<li>In the app, add a custom connector and paste the server address.</li>
+<li>The app opens your website. Log in if asked, check what the app will be able to do, and click <strong>Allow</strong>.</li>
+</ol>
+<p>You are sent back to the app, which is now connected with your account and your permissions.</p>
+<h3 id="disconnect-an-app"><strong>Disconnect an App</strong></h3>
+<p>Go to <strong>Dashboard ➤ Users ➤ Profile</strong> and scroll to <strong>Connected AI Apps</strong>. It lists every app you allowed, with the date it connected and when it was last used. Click <strong>Disconnect</strong> to cut off an app straight away. Administrators can also disconnect apps from another user's profile.</p>
+<hr>
+<h2 id="connect-with-an-application-password">Connect With an Application Password</h2>
+<p>Use this for <strong>Claude Code</strong>, <strong>Claude Desktop</strong>, <strong>Cursor</strong>, <strong>VS Code</strong> and other apps that send a sign-in header instead of opening your website.</p>
 <h3 id="step-1-create-an-application-password"><strong>Step 1: Create an Application Password</strong></h3>
 <ol>
 <li>Go to <strong>Dashboard ➤ Users ➤ Profile</strong>.</li>
@@ -9696,6 +9789,16 @@
 </ul>
 </div>
 <div class="admonition error">
+<p class="admonition-title"><strong>ChatGPT or claude.ai can't connect</strong></p>
+<ul>
+<li>The site must use <strong>https</strong> and be reachable from the internet.</li>
+<li>Check that <strong>Sign In From Web Apps</strong> is enabled and saved.</li>
+<li>In <strong>Settings ➤ Permalinks</strong>, choose any structure except <strong>Plain</strong>.</li>
+<li>Security or firewall plugins must not block <code>/wp-json/</code> or <code>/.well-known/</code> addresses on your site.</li>
+<li>If you clicked <strong>Cancel</strong> by mistake, start the connection again from the app.</li>
+</ul>
+</div>
+<div class="admonition error">
 <p class="admonition-title"><strong>The settings page says WordPress 6.9 or later is needed</strong></p>
 <p>Update WordPress to the latest version.</p>
 </div>
@@ -9717,7 +9820,7 @@
 </div>
 <div class="admonition tip">
 <p class="admonition-title">For developers</p>
-<p>Every tool is a WordPress ability in the <code>realhomes</code> and <code>realhomes-crm</code> categories, so the official <a href="https://github.com/WordPress/mcp-adapter">WordPress MCP Adapter</a> can serve them too. The built-in server lives at <code>/wp-json/ere/v1/mcp</code>. Filters: <code>ere_mcp_enabled</code>, <code>ere_mcp_allows_changes</code>, <code>ere_mcp_tools</code> and <code>ere_mcp_instructions</code>.</p>
+<p>Every tool is a WordPress ability in the <code>realhomes</code> and <code>realhomes-crm</code> categories, so the official <a href="https://github.com/WordPress/mcp-adapter">WordPress MCP Adapter</a> can serve them too. The built-in server lives at <code>/wp-json/ere/v1/mcp</code>. Web apps sign in with OAuth 2.1 (authorization code with PKCE, dynamic client registration and refresh tokens); the discovery documents are at <code>/.well-known/oauth-protected-resource</code> and <code>/.well-known/oauth-authorization-server</code>. Filters: <code>ere_mcp_enabled</code>, <code>ere_mcp_allows_changes</code>, <code>ere_mcp_tools</code>, <code>ere_mcp_instructions</code>, <code>ere_mcp_oauth_enabled</code> and <code>ere_mcp_oauth_user_can_connect</code>.</p>
 </div>
 
 
