@@ -9574,7 +9574,7 @@ View listing
 </tr>
 <tr>
 <td><code>property.price_changed</code></td>
-<td>The price of a property changes. Includes the old and new price.</td>
+<td>The price of a published property changes. Includes the old and new price.</td>
 </tr>
 <tr>
 <td><code>property.submitted</code></td>
@@ -9820,7 +9820,7 @@ View listing
 <p>A delivery succeeds when the app answers with any <code>2xx</code> status within 10 seconds. Otherwise RealHomes tries again after <strong>1 minute, 5 minutes, 30 minutes, 2 hours and 6 hours</strong> (6 attempts in total). Each attempt is listed in the webhook's <strong>Deliveries</strong> with the reason it failed, for example <code>404 Not Found</code> or <code>Operation timed out</code>.</p>
 <ul>
 <li>The <code>ping</code> from <strong>Send test</strong> is not retried.</li>
-<li>A paused or deleted webhook receives nothing.</li>
+<li>A paused or deleted webhook receives nothing, and its waiting retries are dropped.</li>
 <li>In rare cases an app may receive the same event twice. Use the event <code>id</code> to skip one it has already handled.</li>
 </ul>
 <hr>

@@ -9613,7 +9613,8 @@
 </tr>
 </tbody>
 </table>
-<p>Password protected listings return an empty description to anyone who can't manage them.</p>
+<p>Password protected listings are left out for anyone who can't manage them. When a property's map is hidden, its <code>location</code> is <code>null</code> for them too.</p>
+<p>If your site sends edited properties back for review, a published listing that an agent changes through the API goes back to <strong>Pending</strong>, the same as in the dashboard.</p>
 <hr>
 <h2 id="properties">Properties</h2>
 <table>
@@ -9792,7 +9793,7 @@
 <tr>
 <td><code>hide_map</code>, <code>featured</code></td>
 <td>true / false</td>
-<td></td>
+<td>With <code>hide_map</code> on, only users who can manage the property see its <code>location</code>.</td>
 </tr>
 <tr>
 <td><code>types</code>, <code>statuses</code>, <code>cities</code>, <code>features</code></td>
