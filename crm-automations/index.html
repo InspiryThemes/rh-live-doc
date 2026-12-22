@@ -9507,6 +9507,7 @@
 <hr>
 <h2 id="start-from-a-recipe">Start from a Recipe</h2>
 <p>Recipes are ready-made rules for the jobs most agencies need. Click <strong>Add</strong> on a recipe and its rules appear under <strong>Your rules</strong>, switched on. You can change or switch off any of them afterwards.</p>
+<p>If your site uses its own names for deal stages or task statuses, <strong>Deal won</strong> and <strong>Overdue task reminder</strong> may be added switched off. Edit <strong>Deal won</strong> and pick your winning stage, or list your finished statuses in <strong>CRM ➤ Tasks Settings ➤ Finished Task Statuses</strong>, then switch the rule on.</p>
 <table>
 <thead>
 <tr>
@@ -9588,7 +9589,7 @@
 </tr>
 <tr>
 <td>A task becomes overdue</td>
-<td>A task's due date has passed and its status isn't <strong>Completed</strong>, <strong>Cancelled</strong> or <strong>Failed</strong>.</td>
+<td>A task's due date has passed and its status isn't one of your <strong>Finished Task Statuses</strong> in <strong>CRM ➤ Tasks Settings</strong> (<strong>Completed</strong>, <strong>Cancelled</strong> and <strong>Failed</strong> by default).</td>
 </tr>
 <tr>
 <td>A property is published</td>
@@ -9600,7 +9601,7 @@
 </tr>
 </tbody>
 </table>
-<p>The timed triggers are checked every 15 minutes, and each item is handled once per rule. They only count items added after the rule is saved, so switching on a rule never sends a pile of old reminders.</p>
+<p>The timed triggers are checked every 15 minutes, and each item is handled once per rule. They only count items added after the rule is switched on, so switching on a rule never sends a pile of old reminders.</p>
 <h3 id="2-only-if-optional"><strong>2. Only if</strong> (optional)</h3>
 <p>Leave this empty to run the rule for every item, or click <strong>Add condition</strong> so it runs only for some. All conditions must match.</p>
 <table>
