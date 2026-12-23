@@ -10103,7 +10103,8 @@
 <li><strong>Properties you deleted permanently</strong> are not added again. To add them again, edit the import and tick the box next to <strong>Deleted Properties</strong>.</li>
 </ul>
 <p>The columns of your file can change order, and new ones can be added. The importer finds each column by its name. If the <strong>Unique ID Column</strong> is missing or has a new name, the import stops without changing anything, and you need to match the columns again.</p>
-<p>If you edit an imported property in WordPress, your edits stay until that listing changes in the file. Then the values from the file replace them. An empty cell never removes a value from a property.</p>
+<p>If you edit an imported property in WordPress, your edits stay until that listing changes in the file. Then the values from the file replace them. An empty cell never removes a value from a property, except for the price.</p>
+<p>If a listing no longer has a price, for example because it changed to <strong>Price on Application</strong>, its old price is removed from the property. Your website then shows your <a href="../price-format-settings/">Empty Price Text</a> instead. If the price column is missing or every price in the file is empty at once, all prices stay as they are.</p>
 <h3 id="automatic-sync_1"><strong>Automatic Sync</strong></h3>
 <p>Imports from a link can run on their own. Open the import, set <strong>Automatic Sync</strong> to <strong>Every hour</strong>, <strong>Twice a day</strong> or <strong>Once a day</strong>, and save it. The first sync runs a few minutes later.</p>
 <p>To check for changes right away, click <strong>Run Now</strong> on the <strong>Import Properties</strong> page.</p>
