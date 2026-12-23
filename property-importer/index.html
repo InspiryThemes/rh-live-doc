@@ -10054,6 +10054,7 @@
 <h4 id="unique-id-column"><strong>Unique ID Column</strong></h4>
 <p>The column that never changes for a listing, such as its reference. The importer uses it to find the same property on later runs. For Kyero, REAXML, Property Finder and Rightmove BLM, it is chosen for you.</p>
 <p>With <strong>None, match by title and address</strong>, a property is added again if its title or address changes.</p>
+<p>Each ID can be used only once in a file. If two rows have the same ID, the first one is imported and the importer tells you which row was left out.</p>
 <h4 id="status-of-new-properties"><strong>Status of New Properties</strong></h4>
 <p><strong>Published</strong>, <strong>Draft</strong> or <strong>Pending review</strong>. Choose <strong>Draft</strong> if you want to check the properties before they go live. (Default: Published)</p>
 <h4 id="existing-properties"><strong>Existing Properties</strong></h4>
@@ -10065,7 +10066,7 @@
 <li><strong>Unpublish them</strong> – the property becomes a draft.</li>
 <li><strong>Move them to the trash</strong> – the property goes to the trash.</li>
 </ul>
-<p>Only properties added by this import are touched. If a listing returns to the file, its property comes back too.</p>
+<p>Only properties added by this import are touched. If a listing returns to the file, its property comes back with the status it had before.</p>
 <h4 id="images-per-property"><strong>Images per Property</strong></h4>
 <p>The most photos to import for each property, from 1 to 100. (Default: 20)</p>
 <h4 id="automatic-sync"><strong>Automatic Sync</strong></h4>
@@ -10077,7 +10078,7 @@
 <li>Click <strong>View Imported Properties</strong> to check the result.</li>
 </ol>
 <p><a class="glightbox" data-type="image" data-width="100%" data-height="auto" href="../images/property-importer/import-finished.png" data-desc-position="bottom"><img alt="A finished import" src="../images/property-importer/import-finished.png"></a></p>
-<p>You can close the page while the import runs. It continues in the background.</p>
+<p>You can close the page while the import runs. It continues in the background. To end it early, click <strong>Stop</strong>. The import stops after the property it is working on, and the properties already imported stay.</p>
 <p>If something could not be imported, such as a photo with a broken link, the importer shows the row and the reason. The property itself is still added when only a photo fails.</p>
 <div class="admonition tip">
 <p class="admonition-title">Start small</p>
@@ -10097,7 +10098,11 @@
 <li><strong>New listings</strong> are added.</li>
 <li><strong>Changed listings</strong> are updated.</li>
 <li><strong>Unchanged listings</strong> are left alone, and their photos are not downloaded again.</li>
+<li><strong>Photos that failed</strong> are tried again on the next runs, up to five times in total. Until then, the property keeps the photos it had.</li>
+<li><strong>Properties you moved to the trash</strong> stay there. Restore a property to have it updated again.</li>
+<li><strong>Properties you deleted permanently</strong> are not added again. To add them again, edit the import and tick the box next to <strong>Deleted Properties</strong>.</li>
 </ul>
+<p>The columns of your file can change order, and new ones can be added. The importer finds each column by its name. If the <strong>Unique ID Column</strong> is missing or has a new name, the import stops without changing anything, and you need to match the columns again.</p>
 <p>If you edit an imported property in WordPress, your edits stay until that listing changes in the file. Then the values from the file replace them. An empty cell never removes a value from a property.</p>
 <h3 id="automatic-sync_1"><strong>Automatic Sync</strong></h3>
 <p>Imports from a link can run on their own. Open the import, set <strong>Automatic Sync</strong> to <strong>Every hour</strong>, <strong>Twice a day</strong> or <strong>Once a day</strong>, and save it. The first sync runs a few minutes later.</p>
@@ -10109,7 +10114,7 @@
 <hr>
 <h2 id="undo-or-delete-an-import">Undo or Delete an Import</h2>
 <ul>
-<li><strong>Undo</strong> – open the import and click <strong>Undo This Import</strong>. All its properties move to the trash, where you can restore them. This includes properties from every run of that import.</li>
+<li><strong>Undo</strong> – open the import and click <strong>Undo This Import</strong>. All its properties move to the trash, where you can restore them. This includes properties from every run of that import. <strong>Automatic Sync</strong> is turned off as well, so they don't come back on their own. If you run the import again, they are restored.</li>
 <li><strong>Delete</strong> – on the <strong>Import Properties</strong> page, click <strong>Delete</strong>. The import and its sync are removed, but its <strong>properties stay</strong> on your website.</li>
 </ul>
 <div class="admonition warning">
@@ -10155,6 +10160,10 @@
 <div class="admonition error">
 <p class="admonition-title"><strong>The properties were added twice</strong></p>
 <p>The file was imported with <strong>New Import</strong> instead of the existing import, or no <strong>Unique ID Column</strong> is set. Undo the second import, then choose a unique ID column in the first one.</p>
+</div>
+<div class="admonition error">
+<p class="admonition-title"><strong>The file has more than 20,000 listings</strong></p>
+<p>One import reads the first 20,000 listings. Split the file into smaller ones and add an import for each. While a file is too long, no property is unpublished or moved to the trash for being missing from it.</p>
 </div>
 <div class="admonition error">
 <p class="admonition-title"><strong>The agent is not set</strong></p>
